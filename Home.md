@@ -1,3 +1,4 @@
 
 #Boulder Pusher 
-##Rojektisuunnitelma
+##Rojektisuunnitelmaa
+Pokemonin pirullisten kivientyöntö kohtien inspiroima pikkupeli
