@@ -1,0 +1,1 @@
+[Linkki ohjeisiin](http://www.dotnetperls.com/word)
